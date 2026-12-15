@@ -238,4 +238,4 @@ uv run ruff check src tests && uv run mypy src
 
 ## Lizenz
 
-MIT, siehe [LICENSE](LICENSE). Die abgerufenen Daten unterliegen den Bedingungen ihrer jeweiligen Quellen.
+Privates Forschungs- und Schulungsprojekt. Für den Programmcode gilt die [MIT-Lizenz](LICENSE). Abgerufene und gespeicherte Daten unterliegen den Lizenzen und Nutzungsbedingungen ihrer jeweiligen Quellen.
